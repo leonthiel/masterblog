@@ -1,0 +1,14 @@
+[
+    {
+        "id": 2,
+        "author": "Jane Doe1",
+        "title": "Second Post1",
+        "content": "This is another post.1"
+    },
+    {
+        "id": 3,
+        "author": "Leon",
+        "title": "test",
+        "content": "test"
+    }
+]

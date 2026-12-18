@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neuen Eintrag hinzufügen</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Neuen Eintrag erstellen</h1>
+
+    <form action="/add" method="POST">
+        <div>
+            <label for="author">Autor</label><br>
+            <input type="text" id="author" name="author" placeholder="Dein Name" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="title">Titel</label><br>
+            <input type="text" id="title" name="title" placeholder="Titel des Beitrags" required>
+        </div>
+
+        <br>
+
+        <div>
+            <label for="content">Inhalt</label><br>
+            <textarea id="content" name="content" placeholder="Schreibe hier deinen Text..." rows="5" cols="30" required></textarea>
+        </div>
+
+        <br>
+
+        <button type="submit">Hinzufügen</button>
+    </form>
+
+    <br>
+    <a href="/">Zurück zur Übersicht</a>
+</body>
+</html>
